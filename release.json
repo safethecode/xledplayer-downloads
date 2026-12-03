@@ -1,30 +1,30 @@
 {
   "schema": 1,
   "product": "xLEDPlayer",
-  "version": "0.1.0-preview.2",
-  "tag": "v0.1.0-preview.2",
-  "build_number": "2",
+  "version": "0.1.0-preview.3",
+  "tag": "v0.1.0-preview.3",
+  "build_number": "3",
   "architecture": "arm64",
   "minimum_macos": "15.0",
   "prerelease": true,
   "notarized": false,
   "signature": "ad-hoc",
-  "source_revision": "f72826a33786fb52449b683bc08b7fac80d2c79e",
+  "source_revision": "da94e183779fa943ad82761b580dc82cb8164a78",
   "artifacts": [
     {
-      "name": "xLEDPlayer-0.1.0-preview.2-macOS-arm64.dmg",
-      "size": 3862710,
-      "sha256": "295f96d109601dc982dd896a133c307c2488becc10d7e0bcf1e6e232a05d5903",
-      "url": "https://github.com/safethecode/xledplayer-downloads/releases/download/v0.1.0-preview.2/xLEDPlayer-0.1.0-preview.2-macOS-arm64.dmg"
+      "name": "xLEDPlayer-0.1.0-preview.3-macOS-arm64.dmg",
+      "size": 4206893,
+      "sha256": "ee1c853e51097afe817a42b38623fdc373452cd76e4864fe78c2a1fad0b92d1d",
+      "url": "https://github.com/safethecode/xledplayer-downloads/releases/download/v0.1.0-preview.3/xLEDPlayer-0.1.0-preview.3-macOS-arm64.dmg"
     },
     {
-      "name": "xLEDPlayer-0.1.0-preview.2-macOS-arm64.zip",
-      "size": 3316039,
-      "sha256": "6fddbfb41223f2bbc3bb33a8ab0e16f880cb6299c47fef14c57b50f8f2c6320c",
-      "url": "https://github.com/safethecode/xledplayer-downloads/releases/download/v0.1.0-preview.2/xLEDPlayer-0.1.0-preview.2-macOS-arm64.zip"
+      "name": "xLEDPlayer-0.1.0-preview.3-macOS-arm64.zip",
+      "size": 3610307,
+      "sha256": "e279690e78da972a41ef58b6674d503d3d616cd9e8e700aeb65b8765f57bc2e2",
+      "url": "https://github.com/safethecode/xledplayer-downloads/releases/download/v0.1.0-preview.3/xLEDPlayer-0.1.0-preview.3-macOS-arm64.zip"
     }
   ],
   "repository": "safethecode/xledplayer-downloads",
-  "release_url": "https://github.com/safethecode/xledplayer-downloads/releases/tag/v0.1.0-preview.2",
-  "checksums_url": "https://github.com/safethecode/xledplayer-downloads/releases/download/v0.1.0-preview.2/SHA256SUMS.txt"
+  "release_url": "https://github.com/safethecode/xledplayer-downloads/releases/tag/v0.1.0-preview.3",
+  "checksums_url": "https://github.com/safethecode/xledplayer-downloads/releases/download/v0.1.0-preview.3/SHA256SUMS.txt"
 }
